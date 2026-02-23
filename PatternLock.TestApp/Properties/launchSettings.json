@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "PatternLock.TestApp (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "PatternLock.TestApp (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

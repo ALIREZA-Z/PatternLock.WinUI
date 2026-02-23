@@ -1,3 +1,7 @@
 <Solution>
+  <Project Path="PatternLock.TestApp/PatternLock.TestApp.csproj">
+    <Platform Project="x64" />
+    <Deploy />
+  </Project>
   <Project Path="PatternLock.WinUI/PatternLock.WinUI.csproj" />
 </Solution>
