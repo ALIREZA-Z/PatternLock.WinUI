@@ -6,20 +6,6 @@ A reusable, production-ready 3x3 pattern lock component with secure hashing, aut
 
 ---
 
-## ✨ Features
-
-- ✅ 3x3 Android-style pattern lock
-- ✅ Mouse / touch input support
-- ✅ Auto-connect skipped dots (Android behavior)
-- ✅ Real-time trailing line
-- ✅ SHA256 pattern hashing
-- ✅ Constant-time comparison (prevents timing attacks)
-- ✅ Lockout after failed attempts
-- ✅ Clean reusable UserControl
-- ✅ .NET 8 / WinUI 3 compatible
-
----
-
 ## 📦 Installation
 
 ### From NuGet
