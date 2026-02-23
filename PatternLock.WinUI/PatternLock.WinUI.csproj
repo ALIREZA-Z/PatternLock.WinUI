@@ -7,6 +7,15 @@
     <UseWinUI>true</UseWinUI>
 	<Nullable>enable</Nullable>
     <WinUISDKReferences>false</WinUISDKReferences>
+	<!-- NuGet Info -->
+	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+	<PackageId>PatternLock.WinUI</PackageId>
+	<Version>1.0.0</Version>
+	<Authors>Alireza Zareianjahromi</Authors>
+	<Description>Secure Android-style Pattern Lock control for WinUI 3 with hashing and lockout.</Description>
+	<PackageTags>winui;patternlock;security;authentication</PackageTags>
+	<RepositoryUrl>https://github.com/ALIREZA-Z/PatternLock.WinUI</RepositoryUrl>
+	<PackageLicenseExpression>MIT</PackageLicenseExpression>
   </PropertyGroup>
   <ItemGroup>
     <None Remove="Controls\PatternLockControl.xaml" />
